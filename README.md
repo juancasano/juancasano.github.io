@@ -2,7 +2,7 @@
 
 **Desarrollador Web Full Stack · Barcelona**
 
-Proyecto real en producción: [camiglobo.com](https://camiglobo.com)
+Proyectos destacados: [PartePro](https://github.com/juancasano/partepro), desplegado en AWS, y [camiglobo.com](https://camiglobo.com), en producción.
 
 ---
 

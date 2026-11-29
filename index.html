@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <meta name="description" content="Portafolio de Juan Manuel Casanova Lacasa, Desarrollador Web Full Stack en Barcelona. Proyecto real en producción: camiglobo.com.">
+  <meta name="description" content="Portafolio de Juan Manuel Casanova Lacasa, Desarrollador Web Full Stack en Barcelona. Proyectos destacados: PartePro en AWS y camiglobo.com en producción.">
   <title>Portafolio · Juan Manuel Casanova — Desarrollador Web Full Stack</title>
 
   <!-- Open Graph / LinkedIn / WhatsApp / etc. -->
@@ -139,6 +139,22 @@
     .project-image-link:hover .project-image { transform: scale(1.02); }
 
     .project-figure { margin: 0 0 18px; }
+    .project-document { max-width: 390px; }
+    @media (min-width: 760px) {
+      .project-layout {
+        display: grid;
+        grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+        gap: 22px;
+        align-items: start;
+      }
+      .project-document { margin: 0; }
+      .project-document .project-image-link { margin-top: 0; }
+    }
+    .project-document .project-image {
+      aspect-ratio: 672 / 630;
+      object-fit: cover;
+      object-position: top;
+    }
     .project-caption {
       font-size: 0.9rem;
       color: var(--text-light);
@@ -239,7 +255,7 @@
 
     <section class="section" id="perfil">
       <h2><i class="fa-solid fa-user" aria-hidden="true"></i> Perfil profesional</h2>
-      <p>Desarrollador web junior con <strong>proyecto real en producción</strong> y certificación oficial. Busco incorporarme a un equipo técnico donde seguir creciendo como desarrollador.</p>
+      <p>Desarrollador web junior con <strong>Camiglobo en producción y PartePro desplegado en AWS</strong>. Busco incorporarme a un equipo técnico donde seguir creciendo como desarrollador.</p>
       <ul style="padding-left: 20px; margin-top: 10px;">
         <li><strong>E-commerce en producción:</strong> camiglobo.com — +100 productos, PayPal, panel de admin propio, SEO técnico</li>
         <li><strong>Certificación oficial SOC/SEPE</strong> (IFCD0110, 560h) — Calificación: Excelente en todos los módulos</li>
@@ -255,6 +271,35 @@
 
     <section class="section" id="proyectos">
       <h2><i class="fa-solid fa-star" aria-hidden="true"></i> Proyectos</h2>
+      <article class="card" id="partepro">
+        <h3><i class="fa-solid fa-clipboard-check" aria-hidden="true"></i> PartePro — Presupuestos y partes de trabajo</h3>
+        <p class="hint">2026 · Proyecto personal · Aplicación web instalable y Android</p>
+        <div class="project-layout">
+          <div>
+            <p>Los autónomos pueden preparar un presupuesto, convertirlo en parte de trabajo y compartir el PDF con las fotos del trabajo y la firma del cliente.</p>
+            <ul>
+              <li>Angular y Capacitor para la web y Android. API REST con Laravel y MariaDB.</li>
+              <li>Docker Compose en AWS EC2 y documentos privados en S3 con enlaces temporales de descarga.</li>
+              <li>GitHub Actions comprueba Laravel, Angular, el recorrido completo en Chromium y la compilación de Android.</li>
+            </ul>
+            <div class="btn-group">
+              <a href="https://github.com/juancasano/partepro" target="_blank" rel="noopener" class="btn">
+                <i class="fa-brands fa-github" aria-hidden="true"></i> Ver código y documentación
+              </a>
+              <a href="https://github.com/juancasano/partepro/actions/workflows/ci.yml" target="_blank" rel="noopener" class="btn btn-outline">
+                <i class="fa-solid fa-vial" aria-hidden="true"></i> Ver pruebas automatizadas
+              </a>
+            </div>
+          </div>
+          <figure class="project-figure project-document">
+            <a href="assets/partepro-parte-firmado.png" target="_blank" rel="noopener" class="project-image-link" aria-label="Ampliar captura del parte firmado">
+              <img class="project-image" src="assets/partepro-parte-firmado.png" alt="Ejemplo de parte en PDF con importes, foto de prueba y firma del cliente" loading="lazy">
+            </a>
+            <figcaption class="project-caption">PDF de un parte firmado, generado con datos ficticios.</figcaption>
+          </figure>
+        </div>
+      </article>
+
       <article class="card">
         <h3><i class="fa-solid fa-shirt" aria-hidden="true"></i> Camiglobo Barcelona — E-commerce de Camisetas Personalizadas</h3>
         <p class="hint">2025 – Actualidad · <a href="https://camiglobo.com" target="_blank" rel="noopener">camiglobo.com</a> · Proyecto real en producción · Hostinger</p>
@@ -332,7 +377,7 @@
         </div>
         <div class="skill-item">
           <strong>Backend</strong>
-          <span>PHP, MySQL, API REST, OAuth 2.0 — e-commerce en producción</span>
+          <span>PHP, Laravel, MySQL, MariaDB, API REST, OAuth 2.0</span>
         </div>
         <div class="skill-item">
           <strong>Herramientas</strong>
