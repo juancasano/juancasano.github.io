@@ -2,7 +2,7 @@
 
 **Desarrollador Web Full Stack · Barcelona**
 
-Proyectos destacados: [PartePro](https://github.com/juancasano/partepro), desplegado en AWS, y [camiglobo.com](https://camiglobo.com), en producción.
+Proyectos destacados: [ParteNova](https://github.com/juancasano/partenova), desplegado en AWS, y [camiglobo.com](https://camiglobo.com), en producción.
 
 ---
 
@@ -29,9 +29,9 @@ Proyectos destacados: [PartePro](https://github.com/juancasano/partepro), desple
 
 ## Proyectos destacados
 
-### PartePro
+### ParteNova
 
-Aplicación web instalable y para Android. Convierte presupuestos en partes de trabajo con fotos, firma y PDF. Desplegada en AWS EC2 con documentos privados en S3. [Ficha del proyecto](https://juancasano.github.io/#partepro) · [Código y documentación](https://github.com/juancasano/partepro)
+Aplicación web instalable y para Android. Convierte presupuestos en partes de trabajo con fotos, firma y PDF. Desplegada en AWS EC2 con documentos privados en S3. [Ficha del proyecto](https://juancasano.github.io/#partenova) · [Código y documentación](https://github.com/juancasano/partenova)
 
 ### Camiglobo Barcelona
 
