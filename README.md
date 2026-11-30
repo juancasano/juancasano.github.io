@@ -31,7 +31,7 @@ Proyectos destacados: [ParteNova](https://github.com/juancasano/partenova), desp
 
 ### ParteNova
 
-Aplicación web instalable y para Android. Convierte presupuestos en partes de trabajo con fotos, firma y PDF. Desplegada en AWS EC2 con documentos privados en S3. [Ficha del proyecto](https://juancasano.github.io/#partenova) · [Código y documentación](https://github.com/juancasano/partenova)
+Se puede instalar desde el navegador y tiene una versión para Android. Convierte presupuestos en partes de trabajo con fotos, firma y PDF. Desplegada en AWS EC2 con documentos privados en S3. [Ficha del proyecto](https://juancasano.github.io/#partenova) · [Código y documentación](https://github.com/juancasano/partenova)
 
 ### Camiglobo Barcelona
 
