@@ -259,7 +259,7 @@
       <h2><i class="fa-solid fa-user" aria-hidden="true"></i> Perfil profesional</h2>
       <p>Desarrollador web junior con <strong>Camiglobo en producción y ParteNova desplegado en AWS</strong>. Busco incorporarme a un equipo técnico donde seguir creciendo como desarrollador.</p>
       <ul style="padding-left: 20px; margin-top: 10px;">
-        <li><strong>E-commerce en producción:</strong> camiglobo.com — +100 productos, PayPal, panel de admin propio, SEO técnico</li>
+        <li><strong>E-commerce en producción:</strong> camiglobo.com — catálogo, pagos con PayPal y Bizum, panel de administración y SEO técnico</li>
         <li><strong>Certificación oficial SOC/SEPE</strong> (IFCD0110, 560h) — Calificación: Excelente en todos los módulos</li>
         <li><strong>Stack:</strong> PHP, MySQL, JavaScript ES6+, TypeScript, Angular, HTML5, CSS3, Vue.js, AJAX, Git, GitHub</li>
         <li><strong>Formación:</strong> Especialidades de Back End (IFCD54, 300 h) y Front End (IFCD65, 240 h)</li>
@@ -311,7 +311,7 @@
             <img class="project-image" src="assets/camiglobo.png" alt="Captura de la home de camiglobo.com" loading="lazy">
           </a>
           <figcaption class="project-caption">
-            <strong>Home</strong> — e-commerce completo desarrollado de principio a fin en PHP, MySQL, JavaScript ES6 y CSS3. Incluye catálogo dinámico con +100 productos, carrito y checkout, pasarela de pago PayPal, sistema de usuarios con login propio y Google OAuth, recuperación de contraseña, newsletter con envío masivo (PHPMailer/SMTP), personalizador online con Fabric.js, panel de administración propio (productos, pedidos, clientes, biblioteca de recursos), SEO técnico (Sitemap XML, Search Console, Analytics) y seguridad multicapa (18 capas: anti-SQLi/CSRF/XSS, BCRYPT, rate limiting, reCAPTCHA, CSP, HSTS, audit log, GDPR). Desplegado en producción en Hostinger con dominio y DNS propios.
+            <strong>Tienda en producción.</strong> Desarrollé Camiglobo con PHP, MariaDB, JavaScript y CSS en Hostinger. El cliente puede personalizar prendas, comprar como invitado o entrar con Google para consultar sus pedidos. La tienda gestiona el catálogo, los cobros y los avisos de envío desde su panel.
           </figcaption>
         </figure>
 
@@ -329,17 +329,17 @@
             <img class="project-image" src="assets/camiglobo-personalizador.png" alt="Personalizador online con editor de prenda, paletas de colores y controles de diseño" loading="lazy">
           </a>
           <figcaption class="project-caption">
-            <strong>Personalizador online</strong> — editor de diseño visual interactivo construido con Fabric.js 5.3.1 sobre canvas. Permite personalizar prendas en 5 zonas independientes (frontal, espalda, nuca, manga izquierda y manga derecha) con texto editable (20 Google Fonts, 16 efectos: neón, oro, fuego, glitch, 3D…), subida de imágenes propias, biblioteca personal de diseños, filtros, stickers, plantillas, undo/redo, auto-guardado del progreso (JSON serializado en BD) y previsualización en tiempo real. Calcula el precio dinámicamente según las zonas personalizadas (doble cara, nuca, mangas) y exporta los diseños finales a PNG para producción.
+            <strong>Personalizador online.</strong> El editor utiliza Fabric.js para diseñar el frontal, la espalda, la nuca y las mangas. La página PHP prepara la prenda. Un archivo JavaScript gestiona las herramientas, la vista previa y el borrador local, y una hoja CSS adapta los controles a móvil y escritorio. El servidor recalcula el precio con los suplementos elegidos al añadir el diseño al carrito.
           </figcaption>
         </figure>
         <ul>
           <li>Diseño responsive (mobile, tablet y escritorio) con CSS3 y media queries</li>
           <li>E-commerce con más de 100 productos activos en producción</li>
           <li>PHP, JavaScript ES6, HTML5, CSS3 y base de datos MySQL</li>
-          <li>Pasarela de pago PayPal + PHPMailer/SMTP + panel de administración propio</li>
+          <li>PayPal con captura y verificación en el servidor, Bizum con confirmación del ingreso desde el panel y correos transaccionales con PHPMailer</li>
           <li>Personalizador online: subida de imágenes, texto y previsualización en tiempo real</li>
           <li>SEO técnico: Sitemap XML, meta tags, robots.txt, Search Console y Analytics</li>
-          <li>Seguridad multicapa: 18 capas (anti-SQLi/CSRF/XSS, BCRYPT, rate limiting, reCAPTCHA + honeypots, CSP, HSTS, audit log, GDPR)</li>
+          <li>Consultas preparadas con PDO, protección de formularios, límites de intentos y registro de actividad</li>
           <li>Git/GitHub + despliegue en servidor de producción</li>
         </ul>
         <div class="btn-group">
@@ -379,7 +379,7 @@
         </div>
         <div class="skill-item">
           <strong>Seguridad multicapa</strong>
-          <span>18 capas: anti-SQLi (PDO), anti-CSRF, anti-XSS, BCRYPT, rate limiting, reCAPTCHA, CSP, HSTS, audit log, GDPR…</span>
+          <span>Consultas preparadas, protección de formularios, bcrypt, reCAPTCHA y políticas de seguridad del navegador</span>
         </div>
         <div class="skill-item">
           <strong>Despliegue</strong>

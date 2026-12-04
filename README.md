@@ -11,6 +11,7 @@ Proyectos destacados: [ParteNova](https://juancasano.github.io/partenova.html), 
 | Archivo | Descripción |
 |---|---|
 | `index.html` | Portafolio web (página principal) |
+| [documentacion-camiglobo.html](documentacion-camiglobo.html) | Guía técnica de la tienda en producción. La demo pública conserva una copia en `docs/`. |
 | `partenova.html` | Presentación del proyecto y parte firmado de demostración |
 | `cv.html` | Currículum web con vista de impresión optimizada |
 | `cv-juan-manuel-casanova.pdf` | CV en PDF (generado desde `cv.html`) |
@@ -42,8 +43,8 @@ E-commerce de camisetas personalizadas desarrollado desde cero.
 
 **Funcionalidades:**
 - +100 productos activos en producción
-- Pasarela de pago PayPal
-- Personalizador online interactivo (subida de imágenes + previsualización)
+- Compra con cuenta o como invitado, cobro con PayPal y confirmación de Bizum desde el panel
+- Personalizador con Fabric.js, borrador en el navegador y edición de frontal, espalda, nuca y mangas
 - Panel de administración propio
 - SEO técnico completo (Sitemap XML, Search Console, Analytics)
 - Seguridad: HTTPS/SSL, .htaccess, variables de entorno
