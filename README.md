@@ -2,7 +2,7 @@
 
 **Desarrollador Web Full Stack · Barcelona**
 
-Proyectos destacados: [ParteNova](https://github.com/juancasano/partenova), desplegado en AWS, y [camiglobo.com](https://camiglobo.com), en producción.
+Proyectos destacados: [ParteNova](https://juancasano.github.io/partenova.html), desplegado en AWS, y [camiglobo.com](https://camiglobo.com), en producción.
 
 ---
 
@@ -11,6 +11,7 @@ Proyectos destacados: [ParteNova](https://github.com/juancasano/partenova), desp
 | Archivo | Descripción |
 |---|---|
 | `index.html` | Portafolio web (página principal) |
+| `partenova.html` | Presentación del proyecto y parte firmado de demostración |
 | `cv.html` | Currículum web con vista de impresión optimizada |
 | `cv-juan-manuel-casanova.pdf` | CV en PDF (generado desde `cv.html`) |
 
@@ -31,7 +32,7 @@ Proyectos destacados: [ParteNova](https://github.com/juancasano/partenova), desp
 
 ### ParteNova
 
-Se puede instalar desde el navegador y tiene una versión para Android. Convierte presupuestos en partes de trabajo con fotos, firma y PDF. Desplegada en AWS EC2 con documentos privados en S3. [Ficha del proyecto](https://juancasano.github.io/#partenova) · [Código y documentación](https://github.com/juancasano/partenova)
+Se puede instalar desde el navegador y tiene una versión para Android. Convierte presupuestos en partes de trabajo con fotos, firma y PDF. Desplegada en AWS EC2 con documentos privados en S3. [Ver el recorrido y un parte de ejemplo](https://juancasano.github.io/partenova.html)
 
 ### Camiglobo Barcelona
 
