@@ -255,8 +255,8 @@
             .section { margin-bottom: 6px; page-break-inside: auto; break-inside: auto; }
             .section-title { font-size: 10px; margin: 5px 0 2px; page-break-after: avoid; break-after: avoid; }
             .section-divider { margin: 0 0 3px; height: 1.5px; }
-            .item-title { font-size: 9.5px; page-break-after: avoid; break-after: avoid; }
-            .item-subtitle { font-size: 8px; }
+            .item-title { font-size: 9.5px; margin-bottom: 1px; page-break-after: avoid; break-after: avoid; }
+            .item-subtitle { font-size: 8px; margin-bottom: 2px; }
             .hint { font-size: 7.5px; margin: 0 0 2px; }
             ul.bullets { padding-left: 12px; }
             ul.bullets li { margin-bottom: 1px; font-size: 8px; }
@@ -298,12 +298,13 @@
                 <h2 class="sidebar-title">Habilidades técnicas</h2>
                 <hr>
                 <ul class="bulletless">
-                    <li><i class="fa-solid fa-desktop" aria-hidden="true"></i><span><strong>Frontend:</strong> HTML5, CSS3, JS ES6+, Vue.js, Angular, AJAX, Diseño responsive</span></li>
-                    <li><i class="fa-solid fa-server" aria-hidden="true"></i><span><strong>Backend:</strong> PHP, Laravel, MySQL, MariaDB, API REST, OAuth 2.0</span></li>
-                    <li><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i><span><strong>Herramientas:</strong> Git, GitHub, PHPMailer, API PayPal, WordPress</span></li>
+                    <li><i class="fa-solid fa-desktop" aria-hidden="true"></i><span><strong>Frontend:</strong> HTML5, CSS3, JavaScript ES6+, TypeScript, Angular, RxJS, Vue.js, AJAX, diseño responsive</span></li>
+                    <li><i class="fa-solid fa-server" aria-hidden="true"></i><span><strong>Backend:</strong> PHP, Laravel, MySQL, MariaDB, Supabase, API REST, OAuth 2.0</span></li>
+                    <li><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i><span><strong>Herramientas:</strong> Git, GitHub Actions, PHPMailer, API de PayPal, WordPress</span></li>
+                    <li><i class="fa-solid fa-terminal" aria-hidden="true"></i><span><strong>Automatización e IA:</strong> PowerShell, Python, Playwright, ADB, MCP</span></li>
                     <li><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><span><strong>SEO:</strong> Search Console, Analytics, Sitemap XML</span></li>
                     <li><i class="fa-solid fa-shield" aria-hidden="true"></i><span><strong>Seguridad:</strong> 18 capas (PDO preparadas, CSRF, XSS, BCRYPT, rate limiting, reCAPTCHA, CSP, HSTS, GDPR)</span></li>
-                    <li><i class="fa-solid fa-cloud-arrow-up" aria-hidden="true"></i><span><strong>Despliegue:</strong> AWS (EC2, S3), Docker Compose, Hostinger, DNS</span></li>
+                    <li><i class="fa-solid fa-cloud-arrow-up" aria-hidden="true"></i><span><strong>Despliegue:</strong> AWS (EC2, S3), Docker Compose, Netlify, Hostinger, DNS</span></li>
                 </ul>
             </section>
 
@@ -311,9 +312,9 @@
                 <h2 class="sidebar-title">Idiomas</h2>
                 <hr>
                 <ul class="bulletless">
-                    <li><i class="fa-solid fa-language" aria-hidden="true"></i><span>Castellano (Nativo)</span></li>
-                    <li><i class="fa-solid fa-language" aria-hidden="true"></i><span>Catalán (Bilingüe)</span></li>
-                    <li><i class="fa-solid fa-language" aria-hidden="true"></i><span>Inglés (Nivel básico — lectura técnica)</span></li>
+                    <li><i class="fa-solid fa-language" aria-hidden="true"></i><span>Castellano (nativo)</span></li>
+                    <li><i class="fa-solid fa-language" aria-hidden="true"></i><span>Catalán (nativo)</span></li>
+                    <li><i class="fa-solid fa-language" aria-hidden="true"></i><span>Inglés (básico, lectura técnica)</span></li>
                 </ul>
             </section>
         </aside>
@@ -340,6 +341,7 @@
                         <li><strong>Frontend:</strong> HTML5, CSS3, JS ES6+, Vue.js, Angular</li>
                         <li><strong>Backend:</strong> PHP, MySQL</li>
                         <li><strong>Herramientas:</strong> Git, GitHub, PHPMailer, API PayPal, WordPress</li>
+                        <li><strong>Automatización e IA:</strong> PowerShell, Python, Playwright, ADB, MCP</li>
                         <li><strong>SEO:</strong> Search Console, Analytics, Sitemap XML</li>
                         <li><strong>Seguridad:</strong> HTTPS/SSL, .htaccess, .env</li>
                     </ul>
@@ -347,8 +349,8 @@
                 <div>
                     <h3>Idiomas</h3>
                     <ul>
-                        <li>Castellano (Nativo)</li>
-                        <li>Catalán (Bilingüe)</li>
+                        <li>Castellano (nativo)</li>
+                        <li>Catalán (nativo)</li>
                         <li>Inglés (Básico — lectura técnica)</li>
                     </ul>
                 </div>
@@ -378,7 +380,8 @@
                         <ul class="bullets">
                             <li>App para autónomos con versión web instalable y versión para Android. Convierte presupuestos en partes con fotos, firma y PDF.</li>
                             <li>Angular, Laravel, MariaDB y Capacitor. Despliegue con Docker Compose en AWS EC2 y almacenamiento privado en S3.</li>
-                            <li>GitHub Actions verifica las pruebas de Laravel y Angular, el flujo en Chromium y la compilación de Android.</li>
+                            <li>Integré Stripe Checkout en modo de prueba con Laravel para gestionar suscripciones y validar notificaciones firmadas.</li>
+                            <li>GitHub Actions ejecuta las pruebas de Laravel, Angular y Chromium y compila la aplicación Android.</li>
                         </ul>
                     </article>
                     <article class="experience">
@@ -398,11 +401,20 @@
                         </ul>
                     </article>
                     <article class="experience">
+                        <h3 class="item-title">Automatización del desarrollo e integración de IA</h3>
+                        <p class="hint">2026 · Proyecto personal · PowerShell, Python y JavaScript</p>
+                        <ul class="bullets">
+                            <li>Desarrollé una CLI de 31 comandos para revisar repositorios Git, ejecutar pruebas y diagnosticar errores.</li>
+                            <li>Creé 24 flujos reutilizables (skills) para asistentes de IA e integré herramientas mediante el protocolo MCP.</li>
+                            <li>Automaticé tareas en el navegador (Playwright) y en Android (ADB) e incorporé controles de permisos y gestión de errores.</li>
+                        </ul>
+                    </article>
+                    <article class="experience">
                         <h3 class="item-title">Aplicación Fitness — Angular / TypeScript</h3>
                         <p class="hint">2026 &nbsp;|&nbsp; <a href="https://github.com/juancasano/aplicacionfitness-angular" target="_blank" rel="noopener">GitHub</a></p>
                         <ul class="bullets">
-                            <li>App de gestión de rutinas, categorías y ejercicios con Angular, TypeScript, servicios y formularios reactivos</li>
-                            <li>Iteraciones v1–v9 (CRUD, filtrado, edición/borrado) e integración con Supabase</li>
+                            <li>Gestión de rutinas y ejercicios con Angular, TypeScript, RxJS y formularios reactivos.</li>
+                            <li>Integré la API REST de Supabase con HttpClient para consultar, crear, editar y eliminar rutinas.</li>
                         </ul>
                     </article>
                 </section>
@@ -462,16 +474,16 @@
                     <article class="education">
                         <h3 class="item-title">Desarrollo web Back End (IFCD54) — Nivel 3</h3>
                         <p class="item-subtitle">Especialidad formativa · CIFO L’Hospitalet · SOC</p>
-                        <p class="hint">3 dic. 2026 – 19 mar. 2027 · 300 h · Teleformación</p>
+                        <p class="hint">En curso · 3 dic. 2026 – 19 mar. 2027 · 300 h · Teleformación</p>
                         <ul class="bullets">
-                            <li>PHP estructurado y orientado a objetos, SQL y MariaDB, arquitectura MVC con Laravel y desarrollo de aplicaciones web completas.</li>
+                            <li>PHP, SQL, MariaDB y Laravel (MVC). Prácticas con sesiones, cookies, validación de archivos y pruebas de correo con Mailpit.</li>
                         </ul>
                     </article>
                     <article class="education">
                         <h3 class="item-title">Servicios en la nube con AWS (nivel I)</h3>
                         <p class="item-subtitle">Fundació IDFO · Conforcat</p>
                         <p class="hint">Oct. – nov. 2026 · 40 h</p>
-                        <ul class="bullets"><li>Diploma de aprovechamiento</li></ul>
+                        <ul class="bullets"><li>Prácticas con EC2, S3 y control de costes con AWS Budgets. Diploma de aprovechamiento.</li></ul>
                     </article>
                     <article class="education">
                         <h3 class="item-title">Especialidad Front End Web Developer (IFCD65) — Nivel 4</h3>
